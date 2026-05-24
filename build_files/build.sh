@@ -56,7 +56,6 @@ rpm-ostree install \
     eza \
     zoxide \
     fzf \
-    starship \
     fastfetch \
     curl \
     wget \
@@ -70,6 +69,9 @@ rpm-ostree install \
 # 5. WALLPAPER MATERIAL STYLE
 #    Copia un wallpaper Material Blue di default
 # ──────────────────────────────────────────────
+echo "==> Installing starship prompt..."
+curl -sS https://starship.rs/install.sh | sh -s -- --yes
+
 echo "==> Setting up wallpapers directory..."
 mkdir -p /usr/share/backgrounds/materio
 
