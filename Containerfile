@@ -5,7 +5,7 @@ COPY build_files /
 # ──────────────────────────────────────────────
 # Base Image: Aurora (developer-focused, KDE) — Nvidia variant
 # ──────────────────────────────────────────────
-FROM ghcr.io/ublue-os/aurora-nvidia:latest
+FROM ghcr.io/ublue-os/aurora-nvidia-open:stable
 
 # ──────────────────────────────────────────────
 # COSMIC Desktop (via ryanabx COPR)
