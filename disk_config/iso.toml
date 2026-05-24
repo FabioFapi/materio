@@ -1,0 +1,13 @@
+[customizations.installer.kickstart]
+contents = """
+# Materio ISO installer kickstart
+lang it_IT.UTF-8
+keyboard it
+timezone Europe/Rome --utc
+rootpw --lock
+reboot
+
+%post
+bootc switch ghcr.io/TUOUSERNAME/materio:latest
+%end
+"""
