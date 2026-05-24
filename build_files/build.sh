@@ -70,7 +70,7 @@ rpm-ostree install \
 #    Copia un wallpaper Material Blue di default
 # ──────────────────────────────────────────────
 echo "==> Installing starship prompt..."
-curl -sS https://starship.rs/install.sh | sh -s -- --yes
+curl -sS https://starship.rs/install.sh | sh -s -- --yes --bin-dir /usr/bin
 
 echo "==> Setting up wallpapers directory..."
 mkdir -p /usr/share/backgrounds/materio
